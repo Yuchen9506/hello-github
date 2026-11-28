@@ -11,8 +11,8 @@
 - [x] 安装 Git
 - [x] 配置用户名和邮箱
 - [x] 创建本地仓库并提交（commit）
-- [ ] 在 GitHub 上创建远程仓库
-- [ ] 推送（push）到 GitHub
+- [x] 在 GitHub 上创建远程仓库
+- [x] 推送（push）到 GitHub
 
 ## 常用命令备忘
 
